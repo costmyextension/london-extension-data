@@ -1,0 +1,34 @@
+area,decided,approved,approval_rate_pct,against_london,median_weeks,rated,window_from,window_to
+Hammersmith and Fulham,65,64,98,above London's 85%,12,yes,2026-09-08,2026-12-07
+Southwark,83,80,96,above London's 85%,8,yes,2026-09-08,2026-12-07
+Islington,52,50,96,above London's 85%,10,yes,2026-09-08,2026-12-07
+Kensington and Chelsea,46,44,96,above London's 85%,8,yes,2026-09-08,2026-12-07
+Havering,209,197,94,above London's 85%,8,yes,2026-09-08,2026-12-07
+Bexley,169,159,94,above London's 85%,8,yes,2026-09-08,2026-12-07
+Merton,127,118,93,above London's 85%,9,yes,2026-09-08,2026-12-07
+Sutton,116,108,93,above London's 85%,8,yes,2026-09-08,2026-12-07
+Hillingdon,196,180,92,above London's 85%,8,yes,2026-09-08,2026-12-07
+Hackney,61,56,92,above London's 85%,8,yes,2026-09-08,2026-12-07
+Haringey,64,58,91,above London's 85%,8,yes,2026-09-08,2026-12-07
+Westminster,55,50,91,above London's 85%,9,yes,2026-09-08,2026-12-07
+Redbridge,349,308,88,above London's 85%,4,yes,2026-09-08,2026-12-07
+Kingston upon Thames,161,142,88,above London's 85%,7,yes,2026-09-08,2026-12-07
+Camden,49,43,88,above London's 85%,11,yes,2026-09-08,2026-12-07
+Hounslow,198,170,86,in line with London's 85%,8,yes,2026-09-08,2026-12-07
+Ealing,144,122,85,in line with London's 85%,9,yes,2026-09-08,2026-12-07
+Newham,144,123,85,in line with London's 85%,8,yes,2026-09-08,2026-12-07
+Croydon,188,158,84,in line with London's 85%,8,yes,2026-09-08,2026-12-07
+Waltham Forest,138,114,83,in line with London's 85%,8,yes,2026-09-08,2026-12-07
+Brent,196,160,82,below London's 85%,8,yes,2026-09-08,2026-12-07
+Lewisham,119,98,82,below London's 85%,8,yes,2026-09-08,2026-12-07
+Harrow,192,153,80,below London's 85%,8,yes,2026-09-08,2026-12-07
+Tower Hamlets,15,12,80,below London's 85%,8,yes,2026-09-08,2026-12-07
+Lambeth,117,92,79,below London's 85%,8,yes,2026-09-08,2026-12-07
+Barnet,353,271,77,below London's 85%,7,yes,2026-09-08,2026-12-07
+Greenwich,168,128,76,below London's 85%,8,yes,2026-09-08,2026-12-07
+Enfield,187,139,74,below London's 85%,6,yes,2026-09-08,2026-12-07
+Barking and Dagenham,49,35,71,below London's 85%,8,yes,2026-09-08,2026-12-07
+Wandsworth,28,18,64,below London's 85%,8,yes,2026-09-08,2026-12-07
+Richmond upon Thames,164,,,feed records no refusals,,no,2026-09-08,2026-12-07
+Bromley,0,0,,,,no,2026-09-08,2026-12-07
+London,4038,3450,85,,,yes,2026-09-08,2026-12-07
